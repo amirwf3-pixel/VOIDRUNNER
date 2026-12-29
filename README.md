@@ -4,6 +4,8 @@
 
 ### روگ‌لایت استخراجیِ دوبعدی با نمای از بالا
 
+[![CI](https://github.com/amirwf3-pixel/VOIDRUNNER/actions/workflows/ci.yml/badge.svg)](https://github.com/amirwf3-pixel/VOIDRUNNER/actions/workflows/ci.yml)
+
 یک بازی وب سبک و صیقل‌خورده روی HTML5 Canvas — وارد سکتورهای رویه‌ای شو، بجنگ، غارت کن، و قبل از مرگ استخراج کن.
 
 [![Version](https://img.shields.io/badge/version-v1.0.0-7fe6ff?style=flat-square)](https://github.com/amirwf3-pixel/VOIDRUNNER/releases/tag/v1.0.0)
